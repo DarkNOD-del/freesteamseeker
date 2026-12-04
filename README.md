@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Четверг, 03 декабря 2026 в 01:37 по UTC`  
-Последняя сохраненная игра: `Раздача Bread & Fred для EpicGames` 
+Последнее обновление: `Пятница, 04 декабря 2026 в 03:54 по UTC`  
+Последняя сохраненная игра: `Раздача Strange Antiquities для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Bread & Fred для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Strange Antiquities для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
