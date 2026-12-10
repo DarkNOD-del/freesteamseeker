@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Четверг, 10 декабря 2026 в 02:25 по UTC`  
-Последняя сохраненная игра: `Раздача Strange Antiquities для EpicGames` 
+Последнее обновление: `Четверг, 10 декабря 2026 в 17:43 по UTC`  
+Последняя сохраненная игра: `Раздача Call of Juarez: Gunslinger для Steam` 
 
-<img width="100%" src='None' alt='Раздача Strange Antiquities для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Call of Juarez: Gunslinger для Steam'/>
 
 ## 🔗 Сайты-доноры
 
