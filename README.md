@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Четверг, 10 декабря 2026 в 17:43 по UTC`  
-Последняя сохраненная игра: `Раздача Call of Juarez: Gunslinger для Steam` 
+Последнее обновление: `Пятница, 11 декабря 2026 в 08:53 по UTC`  
+Последняя сохраненная игра: `Раздача Skull and Bones для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Call of Juarez: Gunslinger для Steam'/>
+<img width="100%" src='None' alt='Раздача Skull and Bones для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
