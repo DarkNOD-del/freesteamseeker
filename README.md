@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Четверг, 17 декабря 2026 в 09:16 по UTC`  
-Последняя сохраненная игра: `Раздача Skull and Bones для EpicGames` 
+Последнее обновление: `Четверг, 17 декабря 2026 в 17:39 по UTC`  
+Последняя сохраненная игра: `Раздача My Time at Sandrock для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Skull and Bones для EpicGames'/>
+<img width="100%" src='None' alt='Раздача My Time at Sandrock для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
