@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Пятница, 18 декабря 2026 в 11:59 по UTC`  
-Последняя сохраненная игра: `Раздача My Time at Sandrock для EpicGames` 
+Последнее обновление: `Пятница, 18 декабря 2026 в 17:37 по UTC`  
+Последняя сохраненная игра: `Раздача Vampire Party для Steam` 
 
-<img width="100%" src='None' alt='Раздача My Time at Sandrock для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Vampire Party для Steam'/>
 
 ## 🔗 Сайты-доноры
 
