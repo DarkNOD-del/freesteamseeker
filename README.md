@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Понедельник, 21 декабря 2026 в 14:16 по UTC`  
-Последняя сохраненная игра: `Раздача Graveyard Keeper для EpicGames` 
+Последнее обновление: `Понедельник, 21 декабря 2026 в 22:22 по UTC`  
+Последняя сохраненная игра: `Раздача Demonic Mahjong для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Graveyard Keeper для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Demonic Mahjong для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
