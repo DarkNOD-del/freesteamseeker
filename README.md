@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Вторник, 22 декабря 2026 в 13:30 по UTC`  
-Последняя сохраненная игра: `Раздача Demonic Mahjong для EpicGames` 
+Последнее обновление: `Вторник, 22 декабря 2026 в 20:40 по UTC`  
+Последняя сохраненная игра: `Раздача Dungeon Clawler для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Demonic Mahjong для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Dungeon Clawler для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
