@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Среда, 23 декабря 2026 в 09:35 по UTC`  
-Последняя сохраненная игра: `Раздача Dungeon Clawler для EpicGames` 
+Последнее обновление: `Среда, 23 декабря 2026 в 18:39 по UTC`  
+Последняя сохраненная игра: `Раздача Fortune Seller для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Dungeon Clawler для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Fortune Seller для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
