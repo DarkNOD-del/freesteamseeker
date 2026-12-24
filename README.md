@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Четверг, 24 декабря 2026 в 09:51 по UTC`  
-Последняя сохраненная игра: `Раздача Fortune Seller для EpicGames` 
+Последнее обновление: `Четверг, 24 декабря 2026 в 18:18 по UTC`  
+Последняя сохраненная игра: `Раздача Sea of Stars: Sunset Edition для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Fortune Seller для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Sea of Stars: Sunset Edition для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
