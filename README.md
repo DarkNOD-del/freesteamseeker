@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Пятница, 25 декабря 2026 в 09:54 по UTC`  
-Последняя сохраненная игра: `Раздача Sea of Stars: Sunset Edition для EpicGames` 
+Последнее обновление: `Пятница, 25 декабря 2026 в 18:20 по UTC`  
+Последняя сохраненная игра: `Раздача Deathloop для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Sea of Stars: Sunset Edition для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Deathloop для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
