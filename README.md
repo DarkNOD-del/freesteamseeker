@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Понедельник, 28 декабря 2026 в 10:51 по UTC`  
-Последняя сохраненная игра: `Раздача Monument Valley 3 для EpicGames` 
+Последнее обновление: `Понедельник, 28 декабря 2026 в 21:58 по UTC`  
+Последняя сохраненная игра: `Раздача Alien: Isolation для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Monument Valley 3 для EpicGames'/>
+<img width="100%" src='None' alt='Раздача Alien: Isolation для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
