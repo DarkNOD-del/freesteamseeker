@@ -6,10 +6,10 @@
 
 ## ⚡️ Актуальные данные
 
-Последнее обновление: `Вторник, 29 декабря 2026 в 14:51 по UTC`  
-Последняя сохраненная игра: `Раздача Alien: Isolation для EpicGames` 
+Последнее обновление: `Вторник, 29 декабря 2026 в 21:44 по UTC`  
+Последняя сохраненная игра: `Раздача The Survivalists для EpicGames` 
 
-<img width="100%" src='None' alt='Раздача Alien: Isolation для EpicGames'/>
+<img width="100%" src='None' alt='Раздача The Survivalists для EpicGames'/>
 
 ## 🔗 Сайты-доноры
 
